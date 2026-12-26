@@ -32,6 +32,7 @@ Hand-picked by **[Metamorphosis](https://www.metamorphosis.garden)**, a free AI 
 - **[LM Studio](https://lmstudio.ai)**: Point-and-click app for chatting with free AI models offline.
 - **[Jan](https://jan.ai)**: A free, private AI chat app that runs on your own computer.
 - **[OpenRouter](https://openrouter.ai)**: One place to try lots of AI models, including free ones.
+- **[Shuka Planet](https://shukaplanet.com/en/)**: Compare AI subscription prices (ChatGPT Plus, Claude, Gemini) across sellers before you pay; free to use, free public price API. Self-submitted by its operator, who also sells subscriptions (own Plus ¥118/mo, labeled).
 
 ## Images & art
 
